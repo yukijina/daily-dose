@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRef } from "react";
 import { takenKey, toggleInRoutine, toggleTaken, useRoutine, type Slot } from "@/lib/routine";
 import { supplements } from "@/lib/supplements";
@@ -73,7 +74,10 @@ function Tray({ slot, title }: { slot: Slot; title: string }) {
           })}
         </ul>
       ) : (
-        <p className="tray-empty">Empty. Choose {title} on any supplement to add it here.</p>
+        <p className="tray-empty">
+          Empty. Choose {title} on any supplement in <Link href="/discover">Discover</Link> to add it
+          here.
+        </p>
       )}
     </div>
   );

@@ -24,8 +24,8 @@ export function Catalog() {
   }
 
   return (
-    <section className="catalog" id="discover" aria-labelledby="discover-title">
-      <h2 id="discover-title">Discover</h2>
+    <section className="catalog" aria-labelledby="discover-title">
+      <h1 id="discover-title">Discover</h1>
 
       <div className="filters">
         <div className="search" role="search">

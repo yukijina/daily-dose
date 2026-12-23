@@ -15,7 +15,7 @@ export function SupplementCard({ supplement }: { supplement: Supplement }) {
 
   return (
     <article className="card" data-category={category} aria-labelledby={`${id}-name`}>
-      <h3 id={`${id}-name`}>{name}</h3>
+      <h2 id={`${id}-name`}>{name}</h2>
       <p className="card-category">{category}</p>
       <p className="card-purpose">{purpose}</p>
 

@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRoutine } from "@/lib/routine";
 
 export function RoutineLink() {
@@ -7,7 +8,7 @@ export function RoutineLink() {
   const count = morning.length + evening.length;
 
   return (
-    <a href="#routine">
+    <Link href="/#routine">
       My routine
       {count > 0 && (
         <span className="count">
@@ -15,6 +16,6 @@ export function RoutineLink() {
           <span className="visually-hidden"> {count === 1 ? "item" : "items"}</span>
         </span>
       )}
-    </a>
+    </Link>
   );
 }
