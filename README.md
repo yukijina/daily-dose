@@ -1,0 +1,18 @@
+# Daily Dose
+
+Explore common dietary supplements and sort yours into a morning and evening routine.
+Built with Next.js and React. There is no database: routines are saved in the browser's localStorage.
+
+```bash
+npm install
+npm run dev
+```
+
+Then open http://localhost:3000.
+
+- `lib/supplements.ts`: the supplement list. Add or edit entries here.
+- `lib/routine.ts`: saves the routine and daily ticks.
+- `components/`: catalog, cards and routine trays.
+- `app/globals.css`: colors and styles.
+
+The supplement information is general education, not medical advice.
