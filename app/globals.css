@@ -51,13 +51,14 @@ ul {
 h1,
 h2,
 .wordmark,
-.card h3,
+.card h2,
 .tray h3 {
   font-family: var(--font-display), Georgia, serif;
   font-weight: 400;
 }
 
-h2 {
+h2,
+.catalog h1 {
   font-size: clamp(2.25rem, 5vw, 3rem);
   line-height: 1.1;
   color: var(--accent);
@@ -246,17 +247,10 @@ main:focus,
 
 /* Catalog and routine */
 
-.workspace {
-  display: grid;
-  gap: 4rem;
+.page-section {
   max-width: 82rem;
   margin-inline: auto;
   padding: clamp(3rem, 7vw, 5rem) var(--gutter);
-}
-
-.catalog,
-.routine {
-  min-width: 0;
 }
 
 .filters {
@@ -373,7 +367,7 @@ main:focus,
   --band-2: var(--primary);
 }
 
-.card h3 {
+.card h2 {
   color: #fff;
   font-size: 1.7rem;
   line-height: 1.15;
@@ -490,6 +484,12 @@ main:focus,
 
 .tray-empty {
   padding: 1.25rem 1rem;
+}
+
+.tray-empty a {
+  color: var(--accent);
+  font-weight: 600;
+  text-underline-offset: 4px;
 }
 
 .tray li {
@@ -614,20 +614,17 @@ main:focus,
   .hero-art {
     width: 100%;
   }
-}
-
-@media (min-width: 64rem) {
-  .workspace {
-    grid-template-columns: minmax(0, 1fr) 21rem;
-    gap: 3rem;
-  }
 
   .routine {
-    position: sticky;
-    top: calc(var(--header-height) + 1.75rem);
-    align-self: start;
-    max-height: calc(100vh - var(--header-height) - 2.5rem);
-    overflow-y: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 1.25rem;
+    align-items: start;
+  }
+
+  .routine > h2,
+  .routine > p {
+    grid-column: 1 / -1;
   }
 }
 
