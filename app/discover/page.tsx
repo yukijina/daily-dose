@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Catalog } from "@/components/Catalog";
+import { Routine } from "@/components/Routine";
 
 export const metadata: Metadata = {
   title: "Discover supplements | Daily Dose",
@@ -9,8 +10,9 @@ export const metadata: Metadata = {
 
 export default function DiscoverPage() {
   return (
-    <main id="main" className="page-section" tabIndex={-1}>
+    <main id="main" className="page-section workspace" tabIndex={-1}>
       <Catalog />
+      <Routine sidebar />
     </main>
   );
 }

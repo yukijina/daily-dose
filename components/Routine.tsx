@@ -8,18 +8,40 @@ import { SlotIcon } from "./SlotIcon";
 
 const nameById = new Map(supplements.map((s) => [s.id, s.name]));
 
-export function Routine() {
+/** `sidebar` is the Discover page version, which also lists what has not been added yet. */
+export function Routine({ sidebar = false }: { sidebar?: boolean }) {
   return (
     <section className="routine" id="routine" aria-labelledby="routine-title">
       <h2 id="routine-title">My routine</h2>
       <p>Tick things off as you take them. The ticks clear each day.</p>
-      <Tray slot="morning" title="Morning" />
-      <Tray slot="evening" title="Evening" />
+      <Tray slot="morning" title="Morning" sidebar={sidebar} />
+      <Tray slot="evening" title="Evening" sidebar={sidebar} />
+      {sidebar && <NotAdded />}
     </section>
   );
 }
 
-function Tray({ slot, title }: { slot: Slot; title: string }) {
+function NotAdded() {
+  const { morning, evening } = useRoutine();
+  const remaining = supplements.filter((s) => !morning.includes(s.id) && !evening.includes(s.id));
+
+  return (
+    <div className="not-added">
+      <h3>Not added yet ({remaining.length})</h3>
+      {remaining.length > 0 ? (
+        <ul>
+          {remaining.map((s) => (
+            <li key={s.id}>{s.name}</li>
+          ))}
+        </ul>
+      ) : (
+        <p>Every supplement is in your routine.</p>
+      )}
+    </div>
+  );
+}
+
+function Tray({ slot, title, sidebar }: { slot: Slot; title: string; sidebar: boolean }) {
   const routine = useRoutine();
   const heading = useRef<HTMLHeadingElement>(null);
   const ids = routine[slot];
@@ -28,7 +50,10 @@ function Tray({ slot, title }: { slot: Slot; title: string }) {
   function remove(id: string) {
     toggleInRoutine(slot, id);
     // The clicked button disappears, so keep keyboard focus nearby.
-    heading.current?.focus({ preventScroll: true });
+    // On the home page the whole section goes once it is empty, so fall back to the main area.
+    const isLast = routine.morning.length + routine.evening.length === 1;
+    const target = isLast && !sidebar ? document.getElementById("main") : heading.current;
+    target?.focus({ preventScroll: true });
   }
 
   return (
@@ -75,8 +100,13 @@ function Tray({ slot, title }: { slot: Slot; title: string }) {
         </ul>
       ) : (
         <p className="tray-empty">
-          Empty. Choose {title} on any supplement in <Link href="/discover">Discover</Link> to add it
-          here.
+          Empty. Choose {title} on any supplement{" "}
+          {!sidebar && (
+            <>
+              in <Link href="/discover">Discover</Link>{" "}
+            </>
+          )}
+          to add it here.
         </p>
       )}
     </div>
