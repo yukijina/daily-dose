@@ -185,12 +185,13 @@ main:focus,
   display: grid;
   max-width: 82rem;
   margin-inline: auto;
-  padding: clamp(2.75rem, 7vw, 5rem) var(--gutter) 0;
+  padding: clamp(2.75rem, 7vw, 5rem) var(--gutter) clamp(2rem, 5vw, 4rem);
   gap: 2.5rem;
 }
 
+/* No routine below it, so the hero sits directly above the footer. */
 .hero:last-child {
-  padding-bottom: clamp(3rem, 7vw, 5rem);
+  padding-bottom: clamp(5rem, 12vw, 9rem);
 }
 
 .hero h1 {
