@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { HeroArt } from "@/components/HeroArt";
 import { HomeRoutine } from "@/components/HomeRoutine";
+import { HowItWorks } from "@/components/HowItWorks";
 
 export default function Home() {
   return (
@@ -19,6 +20,7 @@ export default function Home() {
         <HeroArt />
       </section>
 
+      <HowItWorks />
       <HomeRoutine />
     </main>
   );

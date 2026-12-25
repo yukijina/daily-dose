@@ -45,12 +45,14 @@ h2,
 h3,
 p,
 ul,
+ol,
 dl,
 dd {
   margin: 0;
 }
 
-ul {
+ul,
+ol {
   padding: 0;
   list-style: none;
 }
@@ -59,6 +61,8 @@ h1,
 h2,
 .wordmark,
 .card h2,
+.steps h3,
+.step-number,
 .tray h3 {
   font-family: var(--font-display), Georgia, serif;
   font-weight: 400;
@@ -196,11 +200,6 @@ main:focus,
   gap: 2.5rem;
 }
 
-/* No routine below it, so the hero sits directly above the footer. */
-.hero:last-child {
-  padding-bottom: clamp(5rem, 12vw, 9rem);
-}
-
 .hero h1 {
   max-width: 11ch;
   color: var(--text);
@@ -255,6 +254,53 @@ main:focus,
 .button:active {
   transform: translateY(5px);
   box-shadow: 0 0 0 var(--strong);
+}
+
+/* How it works */
+
+.steps {
+  display: grid;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.steps li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+/* Arch-shaped to echo the hero art */
+.step-number {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 3.5rem;
+  height: 4.25rem;
+  padding-top: 0.4rem;
+  border-radius: 99px 99px 0 0;
+  background: var(--primary);
+  color: var(--text);
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+.steps li:nth-child(2) .step-number {
+  background: var(--accent);
+}
+
+.steps li:nth-child(3) .step-number {
+  background: var(--secondary);
+}
+
+.steps h3 {
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+.steps p {
+  max-width: 34rem;
+  margin-top: 0.4rem;
 }
 
 /* Catalog and routine */
@@ -659,6 +705,15 @@ main:focus,
 
   .hero-art {
     width: 100%;
+  }
+
+  .steps {
+    grid-template-columns: repeat(3, 1fr);
+    gap: clamp(1.5rem, 4vw, 3rem);
+  }
+
+  .steps li {
+    flex-direction: column;
   }
 
   .page-section > .routine:only-child {
