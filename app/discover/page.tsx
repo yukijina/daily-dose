@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
-import { Catalog } from "@/components/Catalog";
-import { Routine } from "@/components/Routine";
+import type { Metadata } from 'next';
+import { Catalog } from '@/components/Catalog';
+import { Routine } from '@/components/Routine';
 
 export const metadata: Metadata = {
-  title: "Discover supplements | Daily Dose",
+  title: 'Discover supplements | Daily Dose',
   description:
-    "Search common dietary supplements by name or purpose and add them to your morning or evening routine.",
+    'Search common dietary supplements by name or purpose and add them to your morning or evening routine.',
 };
 
 export default function DiscoverPage() {
