@@ -3,6 +3,8 @@
 Explore common dietary supplements and sort yours into a morning and evening routine.
 Built with Next.js and React. There is no database: routines are saved in the browser's localStorage.
 
+Live site: https://daily-dose-vert.vercel.app/
+
 ```bash
 npm install
 npm run dev
