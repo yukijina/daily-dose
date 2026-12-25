@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#4A0F2B"/>
+  <g fill="none" stroke-width="44">
+    <circle cx="860" cy="240" r="330" stroke="#6B1B41"/>
+    <circle cx="860" cy="240" r="270" stroke="#B3175A"/>
+    <circle cx="860" cy="240" r="210" stroke="#FA699E"/>
+  </g>
+  <circle cx="860" cy="240" r="188" fill="#4A0F2B"/>
+  <path d="M925 330a130 130 0 1 1-40-216 104 104 0 1 0 40 216z" fill="#FFE7F0"/>
+  <g fill="#FF9FC7">
+    <path d="M190 95l9 24 24 9-24 9-9 24-9-24-24-9 24-9z"/>
+    <path d="M425 70l7 18 18 7-18 7-7 18-7-18-18-7 18-7z"/>
+    <path d="M330 205l6 16 16 6-16 6-6 16-6-16-16-6 16-6z"/>
+    <path d="M940 165l7 19 19 7-19 7-7 19-7-19-19-7 19-7z"/>
+  </g>
+  <!-- Bed -->
+  <path d="M90 610V395a60 60 0 0 1 120 0v215z" fill="#FA699E"/>
+  <rect x="170" y="515" width="610" height="80" fill="#FFE7F0"/>
+  <rect x="195" y="440" width="185" height="85" rx="40" fill="#FFFFFF"/>
+  <path d="M340 595v-55q0-75 85-75h275q90 0 90 85v45z" fill="#4ADD82"/>
+  <path d="M340 595v-55q0-75 85-75h30q-65 10-65 80v50z" fill="#0F6B3A"/>
+  <g fill="none" stroke="#0F6B3A" stroke-width="10" stroke-linecap="round">
+    <path d="M500 505q30-16 60 0t60 0 60 0M480 550q32-16 64 0t64 0 64 0 64 0"/>
+  </g>
+  <rect y="590" width="1200" height="85" fill="#B3175A"/>
+  <!-- Bedside table with mug and capsule -->
+  <rect x="860" y="470" width="260" height="22" rx="8" fill="#FF9FC7"/>
+  <path d="M885 492h24v100h-24zM1071 492h24v100h-24z" fill="#FF9FC7"/>
+  <path d="M975 405h18a22 22 0 0 1 0 44h-18" fill="none" stroke="#FFFFFF" stroke-width="12"/>
+  <path d="M895 390h84v52a28 28 0 0 1-28 28h-28a28 28 0 0 1-28-28z" fill="#FFFFFF"/>
+  <g transform="rotate(-8 1062 450)">
+    <path d="M1062 432h-22a18 18 0 0 0 0 36h22z" fill="#FA699E"/>
+    <path d="M1062 432h22a18 18 0 0 1 0 36h-22z" fill="#4ADD82"/>
+  </g>
+</svg>

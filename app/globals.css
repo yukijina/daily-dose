@@ -63,13 +63,15 @@ h2,
 .card h2,
 .steps h3,
 .step-number,
-.tray h3 {
+.tray h3,
+.article-card h3 {
   font-family: var(--font-display), Georgia, serif;
   font-weight: 400;
 }
 
 h2,
-.catalog h1 {
+.catalog h1,
+.articles h1 {
   font-size: clamp(2.25rem, 5vw, 3rem);
   line-height: 1.1;
   color: var(--strong);
@@ -660,6 +662,141 @@ main:focus,
   font-size: 0.95rem;
 }
 
+/* Articles */
+
+.articles > p {
+  margin-top: 0.6rem;
+}
+
+.article-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.article-card {
+  position: relative;
+  height: 100%;
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: 0 0 0 1px var(--line);
+  overflow: hidden;
+  transition: transform var(--ease), background-color var(--ease);
+}
+
+.article-card:hover {
+  transform: translateY(-4px);
+  background: var(--surface-hover);
+}
+
+.article-card img,
+.article img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.article-card-copy {
+  padding: 1.25rem;
+}
+
+.article-card h2,
+.article-card h3 {
+  font-size: 1.7rem;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.article-card a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.article-card:hover a {
+  color: var(--strong);
+}
+
+/* Makes the whole card clickable */
+.article-card a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius);
+}
+
+.article-card a:focus-visible {
+  outline: none;
+}
+
+.article-card a:focus-visible::after {
+  outline: 3px solid var(--strong);
+  outline-offset: -3px;
+}
+
+.article-card p {
+  margin-top: 0.7rem;
+}
+
+.text-link {
+  color: var(--strong);
+  font-weight: 600;
+  text-underline-offset: 4px;
+}
+
+.article,
+.related {
+  max-width: 46rem;
+  margin-inline: auto;
+}
+
+.article h1 {
+  margin-top: 1rem;
+  font-size: clamp(2.25rem, 5.5vw, 3.5rem);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.article-intro {
+  margin-block: 1.25rem 2rem;
+  font-size: 1.2rem;
+}
+
+.article img {
+  border-radius: var(--radius);
+}
+
+.article section {
+  margin-top: 2.5rem;
+}
+
+.article h2 {
+  font-size: clamp(1.6rem, 4vw, 2rem);
+  text-wrap: balance;
+}
+
+.article section p {
+  margin-top: 0.8rem;
+}
+
+.article > .button {
+  margin-top: 2.5rem;
+}
+
+.article .article-sources h2 {
+  font-size: 1.4rem;
+}
+
+.article-sources ul {
+  display: grid;
+  gap: 0.6rem;
+  margin-top: 0.8rem;
+}
+
+.related {
+  margin-top: 4rem;
+}
+
 /* Footer */
 
 .site-footer {
@@ -675,18 +812,25 @@ main:focus,
   margin-inline: auto;
 }
 
-@media (max-width: 23rem) {
-  .site-header {
-    gap: 0.5rem;
+/* Three links and the wordmark don't fit on one phone-width row. */
+@media (max-width: 32rem) {
+  :root {
+    --header-height: 6rem;
   }
 
-  .site-header nav {
-    gap: 0.7rem;
-    font-size: 0.95rem;
+  .site-header {
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    gap: 0;
   }
 
   .wordmark {
-    font-size: 1.1rem;
+    align-self: flex-start;
+  }
+
+  .site-header nav {
+    justify-content: space-between;
   }
 }
 

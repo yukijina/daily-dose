@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#FF9FC7"/>
+  <g fill="none" stroke-width="44">
+    <circle cx="600" cy="560" r="470" stroke="#FFE7F0"/>
+    <circle cx="600" cy="560" r="410" stroke="#FA699E"/>
+    <circle cx="600" cy="560" r="350" stroke="#4ADD82"/>
+    <circle cx="600" cy="560" r="290" stroke="#B3175A"/>
+  </g>
+  <circle cx="600" cy="560" r="268" fill="#FFE7F0"/>
+  <rect y="555" width="1200" height="120" fill="#4A0F2B"/>
+  <!-- Shaker bottle -->
+  <path d="M506 255h188l-22 300H528z" fill="#FFFFFF"/>
+  <path d="M515 350q42-26 85 0t85 0L672 555H528z" fill="#FA699E"/>
+  <g stroke="#4A0F2B" stroke-width="7" stroke-linecap="round">
+    <path d="M640 400h28M646 440h20M637 480h26"/>
+  </g>
+  <rect x="490" y="205" width="220" height="58" rx="14" fill="#B3175A"/>
+  <rect x="528" y="160" width="76" height="50" rx="12" fill="#4A0F2B"/>
+  <path d="M640 206v-22q0-26 26-26h34" fill="none" stroke="#4A0F2B" stroke-width="14" stroke-linecap="round"/>
+  <!-- Dumbbell -->
+  <g>
+    <rect x="150" y="482" width="270" height="26" fill="#85405F"/>
+    <rect x="172" y="410" width="46" height="170" rx="14" fill="#0F6B3A"/>
+    <rect x="128" y="435" width="46" height="120" rx="14" fill="#4ADD82"/>
+    <rect x="352" y="410" width="46" height="170" rx="14" fill="#0F6B3A"/>
+    <rect x="396" y="435" width="46" height="120" rx="14" fill="#4ADD82"/>
+  </g>
+  <!-- Banana -->
+  <path d="M790 455c45 72 145 95 232 38 12-8 25 9 15 22-68 88-218 78-268-42-6-15 12-32 21-18z" fill="#FFD75E"/>
+  <path d="M1019 495c12-8 28 8 18 20l-10 11-17-24z" fill="#4A0F2B"/>
+  <path d="M768 472c-6-16 13-32 22-17l7 11-24 17z" fill="#4A0F2B"/>
+  <!-- Capsules -->
+  <g transform="rotate(-12 850 590)">
+    <path d="M850 562h-42a28 28 0 0 0 0 56h42z" fill="#FA699E"/>
+    <path d="M850 562h42a28 28 0 0 1 0 56h-42z" fill="#FFE7F0"/>
+  </g>
+  <g transform="rotate(14 990 600)">
+    <path d="M990 576h-36a24 24 0 0 0 0 48h36z" fill="#4ADD82"/>
+    <path d="M990 576h36a24 24 0 0 1 0 48h-36z" fill="#FFFFFF"/>
+  </g>
+</svg>

@@ -11,6 +11,7 @@ npm run dev
 Then open http://localhost:3000.
 
 - `lib/supplements.ts`: the supplement list. Add or edit entries here.
+- `lib/articles.ts`: the articles. Their images are in `public/articles/`.
 - `lib/routine.ts`: saves the routine and daily ticks.
 - `components/`: catalog, cards and routine trays.
 - `app/globals.css`: colors and styles.
