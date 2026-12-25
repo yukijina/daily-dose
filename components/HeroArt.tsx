@@ -1,10 +1,10 @@
 /** Decorative 1970s-style arches around a day-and-night capsule. */
 export function HeroArt() {
   const arches = [
-    { r: 218, color: "#D946EF" },
-    { r: 182, color: "#FBBF24" },
-    { r: 146, color: "#06B6D4" },
-    { r: 110, color: "#E9D5FF" },
+    { r: 218, color: "#FA699E" },
+    { r: 182, color: "#FF9FC7" },
+    { r: 146, color: "#4ADD82" },
+    { r: 110, color: "#B3175A" },
   ];
 
   return (
@@ -21,10 +21,10 @@ export function HeroArt() {
         ))}
       </g>
       <g transform="rotate(18 240 290)">
-        <path d="M190 285v-45a50 50 0 0 1 100 0v45z" fill="#FBBF24" />
-        <path d="M190 285v45a50 50 0 0 0 100 0v-45z" fill="#06B6D4" />
-        <circle cx="240" cy="243" r="17" fill="#1E1B4B" />
-        <path d="M250 347a20 20 0 1 1 0-34 17 17 0 0 0 0 34z" fill="#1E1B4B" />
+        <path d="M190 285v-45a50 50 0 0 1 100 0v45z" fill="#FF9FC7" />
+        <path d="M190 285v45a50 50 0 0 0 100 0v-45z" fill="#4ADD82" />
+        <circle cx="240" cy="243" r="17" fill="#4A0F2B" />
+        <path d="M250 347a20 20 0 1 1 0-34 17 17 0 0 0 0 34z" fill="#4A0F2B" />
       </g>
     </svg>
   );

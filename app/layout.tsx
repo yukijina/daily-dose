@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     "Look up what common dietary supplements are generally used for, then sort yours into a morning and evening routine.",
 };
 
-export const viewport: Viewport = { themeColor: "#1E1B4B" };
+export const viewport: Viewport = { themeColor: "#FFE7F0" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
