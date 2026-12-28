@@ -35,6 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <nav aria-label="Main">
             <Link href="/discover">Discover</Link>
             <Link href="/articles">Articles</Link>
+            <Link href="/quiz">Quiz</Link>
             <RoutineLink />
           </nav>
           <Link className="button button-outline" href="/discover">
@@ -57,6 +58,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <nav aria-label="Footer">
               <Link href="/discover">Discover</Link>
               <Link href="/articles">Articles</Link>
+              <Link href="/quiz">Quiz</Link>
               <RoutineLink />
             </nav>
             <p className="footer-wordmark" aria-hidden="true">
