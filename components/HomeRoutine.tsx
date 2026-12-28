@@ -23,7 +23,9 @@ export function HomeRoutine() {
 
   return (
     <div className="page-section">
-      <Routine />
+      <div className="panel panel-mint">
+        <Routine />
+      </div>
     </div>
   );
 }
