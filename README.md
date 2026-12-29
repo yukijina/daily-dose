@@ -15,6 +15,7 @@ Then open http://localhost:3000.
 - `lib/supplements.ts`: the supplement list. Add or edit entries here.
 - `lib/articles.ts`: the articles. Their images are in `public/articles/`.
 - `lib/quiz.ts`: the quiz questions, answers and explanations.
+- `lib/foods.ts`: the foods, their nutrients and sources. Their images are in `public/foods/`.
 - `lib/pairings.ts`: which supplements go together, plus the check of the saved routine. Each pair links its source.
 - `lib/routine.ts`: saves the routine and daily ticks.
 - `components/`: catalog, cards and routine trays.

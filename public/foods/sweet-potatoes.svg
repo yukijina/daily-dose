@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#FFAF87"/>
+  <g fill="none" stroke-width="44">
+    <circle cx="600" cy="560" r="470" stroke="#FFFAF7"/>
+    <circle cx="600" cy="560" r="410" stroke="#4CE0B3"/>
+    <circle cx="600" cy="560" r="350" stroke="#FF8E72"/>
+    <circle cx="600" cy="560" r="290" stroke="#377771"/>
+  </g>
+  <circle cx="600" cy="560" r="268" fill="#FFFAF7"/>
+  <rect y="555" width="1200" height="120" fill="#141D1C"/>
+  <!-- Whole sweet potato -->
+  <path d="M300 505c30-110 150-190 290-190 130 0 230 50 262 112 14 28-14 44-52 50-80 14-110 84-250 96-130 10-268 10-250-68z" fill="#C4553D"/>
+  <g fill="none" stroke="#8E3527" stroke-width="8" stroke-linecap="round"><path d="M430 420q24-20 50-24M560 370q26-8 46-4M400 510q22 10 44 6M690 400q24 0 40 12M560 470q20 6 38 0"/></g>
+  <!-- Slices -->
+  <g stroke="#C4553D" stroke-width="12"><ellipse cx="930" cy="530" rx="78" ry="66" fill="#FF9A4D"/><ellipse cx="825" cy="545" rx="78" ry="66" fill="#FF9A4D"/><ellipse cx="720" cy="560" rx="78" ry="66" fill="#FFA963"/></g>
+  <g fill="none" stroke="#FFD0A3" stroke-width="7" stroke-linecap="round"><ellipse cx="720" cy="560" rx="42" ry="34"/><path d="M720 552v16"/></g>
+  <!-- Leaf -->
+  <path d="M300 505q-90-20-104-120 98 14 104 120z" fill="#377771"/>
+  <path d="M292 492q-30-50-66-76" fill="none" stroke="#4CE0B3" stroke-width="7" stroke-linecap="round"/>
+</svg>

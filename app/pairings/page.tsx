@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { CardSources } from "@/components/CardSources";
 import { RoutineCheck } from "@/components/RoutineCheck";
 import { pairings, type PairingKind } from "@/lib/pairings";
 import { supplements } from "@/lib/supplements";
@@ -39,16 +40,7 @@ export default function PairingsPage() {
                   <p>
                     <strong>What to do:</strong> {tip}
                   </p>
-                  <ul className="pairing-sources" aria-label="Sources">
-                    {sources.map(({ label, url }) => (
-                      <li key={url}>
-                        <a href={url} target="_blank" rel="noopener noreferrer">
-                          {label}
-                          <span className="visually-hidden"> (opens in a new tab)</span>
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
+                  <CardSources sources={sources} />
                 </li>
               ))}
           </ul>

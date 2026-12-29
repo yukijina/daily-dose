@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#FFDBCB"/>
+  <g fill="none" stroke-width="44">
+    <circle cx="600" cy="560" r="470" stroke="#FFFAF7"/>
+    <circle cx="600" cy="560" r="410" stroke="#FF8E72"/>
+    <circle cx="600" cy="560" r="350" stroke="#FFAF87"/>
+    <circle cx="600" cy="560" r="290" stroke="#4CE0B3"/>
+  </g>
+  <circle cx="600" cy="560" r="268" fill="#FFFAF7"/>
+  <rect y="555" width="1200" height="120" fill="#141D1C"/>
+  <g transform="translate(560 560) rotate(-58) scale(0.95)">
+    <path d="M0 0v-70" stroke="#4CE0B3" stroke-width="16" stroke-linecap="round"/>
+    <path d="M0-50C-90-50-120-130-84-200-64-250-30-290 0-320 30-290 64-250 84-200 120-130 90-50 0-50z" fill="#00504B"/>
+    <path d="M0-56v-200M0-110l-44-40M0-110l44-40M0-170l-36-36M0-170l36-36" fill="none" stroke="#4CE0B3" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(640 560) rotate(58) scale(0.95)">
+    <path d="M0 0v-70" stroke="#4CE0B3" stroke-width="16" stroke-linecap="round"/>
+    <path d="M0-50C-90-50-120-130-84-200-64-250-30-290 0-320 30-290 64-250 84-200 120-130 90-50 0-50z" fill="#00504B"/>
+    <path d="M0-56v-200M0-110l-44-40M0-110l44-40M0-170l-36-36M0-170l36-36" fill="none" stroke="#4CE0B3" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(575 560) rotate(-29) scale(1.08)">
+    <path d="M0 0v-70" stroke="#4CE0B3" stroke-width="16" stroke-linecap="round"/>
+    <path d="M0-50C-90-50-120-130-84-200-64-250-30-290 0-320 30-290 64-250 84-200 120-130 90-50 0-50z" fill="#377771"/>
+    <path d="M0-56v-200M0-110l-44-40M0-110l44-40M0-170l-36-36M0-170l36-36" fill="none" stroke="#4CE0B3" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(625 560) rotate(29) scale(1.08)">
+    <path d="M0 0v-70" stroke="#4CE0B3" stroke-width="16" stroke-linecap="round"/>
+    <path d="M0-50C-90-50-120-130-84-200-64-250-30-290 0-320 30-290 64-250 84-200 120-130 90-50 0-50z" fill="#377771"/>
+    <path d="M0-56v-200M0-110l-44-40M0-110l44-40M0-170l-36-36M0-170l36-36" fill="none" stroke="#4CE0B3" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(600 565) rotate(0) scale(1.2)">
+    <path d="M0 0v-70" stroke="#FFFAF7" stroke-width="16" stroke-linecap="round"/>
+    <path d="M0-50C-90-50-120-130-84-200-64-250-30-290 0-320 30-290 64-250 84-200 120-130 90-50 0-50z" fill="#2F9C7F"/>
+    <path d="M0-56v-200M0-110l-44-40M0-110l44-40M0-170l-36-36M0-170l36-36" fill="none" stroke="#FFFAF7" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <!-- Tie -->
+  <rect x="535" y="520" width="130" height="34" rx="17" fill="#FF8E72"/>
+  <path d="M560 554h80l22 52H538z" fill="#2F9C7F"/>
+</svg>

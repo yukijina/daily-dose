@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#377771"/>
+  <g fill="none" stroke-width="44">
+    <circle cx="600" cy="560" r="470" stroke="#FFFAF7"/>
+    <circle cx="600" cy="560" r="410" stroke="#4CE0B3"/>
+    <circle cx="600" cy="560" r="350" stroke="#FFAF87"/>
+    <circle cx="600" cy="560" r="290" stroke="#FF8E72"/>
+  </g>
+  <circle cx="600" cy="560" r="268" fill="#FFFAF7"/>
+  <rect y="555" width="1200" height="120" fill="#141D1C"/>
+  <!-- Whole orange -->
+  <circle cx="455" cy="430" r="150" fill="#FF9A3D"/>
+  <path d="M350 400q18-62 74-82" fill="none" stroke="#FFC98A" stroke-width="14" stroke-linecap="round"/>
+  <path d="M455 292v-34" stroke="#141D1C" stroke-width="14" stroke-linecap="round"/>
+  <path d="M460 272q34-78 124-66-20 82-124 66z" fill="#4CE0B3"/>
+  <!-- Half orange -->
+  <circle cx="735" cy="446" r="140" fill="#FF9A3D"/>
+  <circle cx="735" cy="446" r="120" fill="#FFFAF7"/>
+  <g fill="#FFB25E" stroke="#FFB25E" stroke-width="6"><path d="M735 426l-28-66q28-20 56 0z" transform="rotate(0 735 446)" stroke-linejoin="round"/><path d="M735 426l-28-66q28-20 56 0z" transform="rotate(45 735 446)" stroke-linejoin="round"/><path d="M735 426l-28-66q28-20 56 0z" transform="rotate(90 735 446)" stroke-linejoin="round"/><path d="M735 426l-28-66q28-20 56 0z" transform="rotate(135 735 446)" stroke-linejoin="round"/><path d="M735 426l-28-66q28-20 56 0z" transform="rotate(180 735 446)" stroke-linejoin="round"/><path d="M735 426l-28-66q28-20 56 0z" transform="rotate(225 735 446)" stroke-linejoin="round"/><path d="M735 426l-28-66q28-20 56 0z" transform="rotate(270 735 446)" stroke-linejoin="round"/><path d="M735 426l-28-66q28-20 56 0z" transform="rotate(315 735 446)" stroke-linejoin="round"/></g>
+  <!-- Wedge -->
+  <path d="M880 545h190a95 80 0 0 1-190 0z" fill="#FF9A3D"/>
+  <path d="M900 545h150a75 60 0 0 1-150 0z" fill="#FFC98A"/>
+</svg>

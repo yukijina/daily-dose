@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#FFAF87"/>
+  <g fill="none" stroke-width="44">
+    <circle cx="600" cy="560" r="470" stroke="#FFFAF7"/>
+    <circle cx="600" cy="560" r="410" stroke="#FF8E72"/>
+    <circle cx="600" cy="560" r="350" stroke="#4CE0B3"/>
+    <circle cx="600" cy="560" r="290" stroke="#377771"/>
+  </g>
+  <circle cx="600" cy="560" r="268" fill="#FFFAF7"/>
+  <rect y="555" width="1200" height="120" fill="#141D1C"/>
+  <!-- Whole egg -->
+  <path d="M430 575c-78 0-118-54-118-122 0-88 58-178 118-178s118 90 118 178c0 68-40 122-118 122z" fill="#FFDBCB"/>
+  <path d="M362 430c4-50 24-90 48-108" fill="none" stroke="#FFFAF7" stroke-width="14" stroke-linecap="round"/>
+  <!-- Halved egg -->
+  <path d="M700 580c-86 0-130-58-130-132 0-94 64-190 130-190s130 96 130 190c0 74-44 132-130 132z" fill="#FFAF87"/>
+  <path d="M700 562c-74 0-112-50-112-114 0-84 56-170 112-170s112 86 112 170c0 64-38 114-112 114z" fill="#FFFFFF"/>
+  <circle cx="700" cy="462" r="62" fill="#FFC93C"/>
+  <path d="M664 452q6-26 30-32" fill="none" stroke="#FFFAF7" stroke-width="10" stroke-linecap="round"/>
+</svg>

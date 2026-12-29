@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#4CE0B3"/>
+  <g fill="none" stroke-width="44">
+    <circle cx="600" cy="560" r="470" stroke="#FFFAF7"/>
+    <circle cx="600" cy="560" r="410" stroke="#FFAF87"/>
+    <circle cx="600" cy="560" r="350" stroke="#FFDBCB"/>
+    <circle cx="600" cy="560" r="290" stroke="#377771"/>
+  </g>
+  <circle cx="600" cy="560" r="268" fill="#FFFAF7"/>
+  <rect y="555" width="1200" height="120" fill="#141D1C"/>
+  <!-- Board -->
+  <rect x="270" y="530" width="660" height="44" rx="22" fill="#FFAF87"/>
+  <!-- Fillet -->
+  <path d="M330 530q-14-150 150-190 190-44 340 40 70 42 62 150z" fill="#FF8E72"/>
+  <path d="M330 530q-2-24 4-44 270 34 546 0 4 20 2 44z" fill="#3F4947"/>
+  <g fill="none" stroke="#FFDBCB" stroke-width="12" stroke-linecap="round">
+    <path d="M450 375q46 40 24 100M540 352q54 50 30 134M640 350q52 54 26 138M735 370q44 46 22 112M815 408q26 30 14 66"/>
+  </g>
+  <!-- Lemon -->
+  <circle cx="955" cy="520" r="66" fill="#FFD75E"/>
+  <circle cx="955" cy="520" r="52" fill="#FFFAF7"/>
+  <g fill="#FFD75E"><path d="M955 514l-17-34q17-9 34 0z" transform="rotate(0 955 520)"/><path d="M955 514l-17-34q17-9 34 0z" transform="rotate(60 955 520)"/><path d="M955 514l-17-34q17-9 34 0z" transform="rotate(120 955 520)"/><path d="M955 514l-17-34q17-9 34 0z" transform="rotate(180 955 520)"/><path d="M955 514l-17-34q17-9 34 0z" transform="rotate(240 955 520)"/><path d="M955 514l-17-34q17-9 34 0z" transform="rotate(300 955 520)"/></g>
+  <!-- Dill -->
+  <g fill="none" stroke="#377771" stroke-width="9" stroke-linecap="round">
+    <path d="M190 552q40-90 20-180M204 500l-46-34M206 500l44-44M212 450l-40-34M213 450l38-40M212 405l-28-28"/>
+  </g>
+</svg>

@@ -88,7 +88,8 @@ h2 {
 .catalog h1,
 .articles h1,
 .quiz h1,
-.pairings h1 {
+.pairings h1,
+.foods h1 {
   font-size: clamp(2.5rem, 6vw, 4rem);
   line-height: 1.1;
 }
@@ -1151,16 +1152,82 @@ main > .page-section {
   background: var(--peach);
 }
 
-.pairing-sources {
+.card-sources {
   margin-top: auto;
   font-size: 0.875rem;
 }
 
-.pairing-sources a {
+.card-sources a {
   display: inline-block;
   padding-block: 0.25rem;
   color: inherit;
   text-underline-offset: 4px;
+}
+
+/* Foods */
+
+.foods > p {
+  max-width: 42rem;
+  margin-top: 0.6rem;
+}
+
+.foods .card-grid {
+  margin-block: 2rem;
+}
+
+.food-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border-radius: var(--radius);
+  background: var(--surface-hover);
+  overflow: hidden;
+}
+
+.food-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.food-card-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.5rem;
+}
+
+.food-card h2 {
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+
+.food-card h3 {
+  font-family: inherit;
+  font-size: 1rem;
+  letter-spacing: normal;
+}
+
+.food-nutrients {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.food-nutrients .pill-label {
+  border-color: transparent;
+  background: var(--mint);
+  font-weight: 600;
+}
+
+.food-benefits {
+  padding-left: 1.1rem;
+  list-style: disc;
+}
+
+.food-benefits li + li {
+  margin-top: 0.3rem;
 }
 
 /* Footer */
@@ -1218,8 +1285,9 @@ main > .page-section {
   user-select: none;
 }
 
-/* Five links and the wordmark don't fit on one narrow row. */
-@media (max-width: 40rem) {
+/* The links don't fit beside the wordmark here, so they get their own row.
+   My routine sits next to the wordmark to leave room for the rest. */
+@media (max-width: 47.99rem) {
   :root {
     --header-height: 6rem;
   }
@@ -1236,26 +1304,20 @@ main > .page-section {
   }
 
   .site-header nav {
-    justify-content: space-between;
-    gap: 0.3rem;
+    gap: clamp(0.3rem, 3vw, 1.5rem);
+  }
+
+  .site-header nav a:last-child {
+    position: absolute;
+    top: 0.25rem;
+    right: var(--gutter);
   }
 }
 
 @media (max-width: 26rem) {
   .site-header nav {
-    font-size: 0.875rem;
-  }
-}
-
-@media (max-width: 22rem) {
-  .site-header nav {
-    font-size: 0.8125rem;
-  }
-
-  .count {
-    min-width: 1.25rem;
-    padding-inline: 0.25rem;
-    font-size: 0.75rem;
+    justify-content: space-between;
+    gap: 0.3rem;
   }
 }
 
@@ -1311,7 +1373,7 @@ main > .page-section {
   }
 }
 
-@media (min-width: 58rem) {
+@media (min-width: 69rem) {
   .site-header .button {
     display: inline-flex;
     justify-self: end;
