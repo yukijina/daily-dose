@@ -167,7 +167,7 @@ main:focus,
   white-space: nowrap;
 }
 
-.site-header nav {
+.nav-links {
   display: flex;
   gap: clamp(0.9rem, 3vw, 2rem);
 }
@@ -190,6 +190,29 @@ main:focus,
 
 .site-header .button {
   display: none;
+}
+
+.menu-button {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-right: -10px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  transition: background-color var(--ease);
+}
+
+.menu-button:hover {
+  background: var(--surface-hover);
+}
+
+.menu-button svg {
+  width: 24px;
+  height: 24px;
 }
 
 .count {
@@ -1285,39 +1308,46 @@ main > .page-section {
   user-select: none;
 }
 
-/* The links don't fit beside the wordmark here, so they get their own row.
-   My routine sits next to the wordmark to leave room for the rest. */
+/* The links don't fit beside the wordmark on phones, so they open from a
+   menu button. */
 @media (max-width: 47.99rem) {
-  :root {
-    --header-height: 6rem;
+  .menu-button {
+    display: inline-flex;
   }
 
-  .site-header {
-    flex-direction: column;
-    align-items: stretch;
-    justify-content: center;
-    gap: 0;
+  .nav-links {
+    display: none;
   }
 
-  .wordmark {
-    align-self: flex-start;
-  }
-
-  .site-header nav {
-    gap: clamp(0.3rem, 3vw, 1.5rem);
-  }
-
-  .site-header nav a:last-child {
+  .nav-links.is-open {
     position: absolute;
-    top: 0.25rem;
-    right: var(--gutter);
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    max-height: calc(100dvh - var(--header-height));
+    padding: 0.25rem var(--gutter) 1rem;
+    overflow-y: auto;
+    border-bottom: 1px solid var(--line);
+    border-radius: 0 0 var(--radius) var(--radius);
+    background: var(--background);
+    box-shadow: 0 16px 24px -12px rgb(20 29 28 / 0.2);
   }
-}
 
-@media (max-width: 26rem) {
-  .site-header nav {
-    justify-content: space-between;
-    gap: 0.3rem;
+  .site-header .nav-links a {
+    min-height: 52px;
+    font-size: 1.125rem;
+  }
+
+  .site-header .nav-links a + a {
+    border-top: 1px solid var(--line);
+  }
+
+  /* Keep focus rings inside the panel, which clips its overflow. */
+  .nav-links a:focus-visible {
+    outline-offset: -3px;
   }
 }
 

@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Bagel_Fat_One, Instrument_Sans, Red_Hat_Display } from "next/font/google";
 import Link from "next/link";
 import { RoutineLink } from "@/components/RoutineLink";
+import { SiteNav } from "@/components/SiteNav";
 import "./globals.css";
 
 const display = Bagel_Fat_One({ weight: "400", subsets: ["latin"], variable: "--font-display" });
@@ -32,14 +33,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Link className="wordmark" href="/">
             Daily Dose
           </Link>
-          <nav aria-label="Main">
+          <SiteNav>
             <Link href="/discover">Discover</Link>
             <Link href="/foods">Foods</Link>
             <Link href="/pairings">Pairings</Link>
             <Link href="/articles">Articles</Link>
             <Link href="/quiz">Quiz</Link>
             <RoutineLink />
-          </nav>
+          </SiteNav>
           <Link className="button button-outline" href="/discover">
             Browse supplements
           </Link>
