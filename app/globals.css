@@ -87,7 +87,8 @@ h2 {
 
 .catalog h1,
 .articles h1,
-.quiz h1 {
+.quiz h1,
+.pairings h1 {
   font-size: clamp(2.5rem, 6vw, 4rem);
   line-height: 1.1;
 }
@@ -1074,6 +1075,94 @@ main > .page-section {
   background: var(--mint);
 }
 
+/* Pairings */
+
+.pairings > p {
+  margin-block: 0.6rem 2rem;
+}
+
+.routine-check {
+  display: grid;
+  justify-items: start;
+  gap: 1rem;
+}
+
+.routine-check > p {
+  max-width: 42rem;
+}
+
+.routine-check ul {
+  display: grid;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.routine-check li {
+  display: grid;
+  justify-items: start;
+  gap: 0.5rem;
+  padding: 1.25rem;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+
+.routine-check h3,
+.pairing-card h3 {
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+.routine-check .pill-label {
+  border-color: transparent;
+  background: var(--mint);
+  font-weight: 600;
+}
+
+.routine-check .pill-label[data-attention="true"] {
+  background: var(--tangerine);
+}
+
+.routine-check-note {
+  font-size: 0.9375rem;
+}
+
+.pairing-group {
+  margin-top: 3rem;
+}
+
+.pairing-group > p {
+  margin-block: 0.4rem 1.25rem;
+}
+
+.pairing-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  background: var(--mint);
+}
+
+.pairing-card[data-kind="apart"] {
+  background: var(--tangerine);
+}
+
+.pairing-card[data-kind="ask"] {
+  background: var(--peach);
+}
+
+.pairing-sources {
+  margin-top: auto;
+  font-size: 0.875rem;
+}
+
+.pairing-sources a {
+  display: inline-block;
+  padding-block: 0.25rem;
+  color: inherit;
+  text-underline-offset: 4px;
+}
+
 /* Footer */
 
 .site-footer {
@@ -1129,8 +1218,8 @@ main > .page-section {
   user-select: none;
 }
 
-/* Four links and the wordmark don't fit on one phone-width row. */
-@media (max-width: 32rem) {
+/* Five links and the wordmark don't fit on one narrow row. */
+@media (max-width: 40rem) {
   :root {
     --header-height: 6rem;
   }
@@ -1148,7 +1237,25 @@ main > .page-section {
 
   .site-header nav {
     justify-content: space-between;
-    gap: 0.4rem;
+    gap: 0.3rem;
+  }
+}
+
+@media (max-width: 26rem) {
+  .site-header nav {
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 22rem) {
+  .site-header nav {
+    font-size: 0.8125rem;
+  }
+
+  .count {
+    min-width: 1.25rem;
+    padding-inline: 0.25rem;
+    font-size: 0.75rem;
   }
 }
 
@@ -1167,11 +1274,6 @@ main > .page-section {
 
   .site-header .wordmark {
     justify-self: start;
-  }
-
-  .site-header .button {
-    display: inline-flex;
-    justify-self: end;
   }
 
   .intro {
@@ -1206,6 +1308,13 @@ main > .page-section {
   .panel > .routine > h2,
   .panel > .routine > p {
     grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 58rem) {
+  .site-header .button {
+    display: inline-flex;
+    justify-self: end;
   }
 }
 
