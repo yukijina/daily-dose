@@ -112,6 +112,24 @@ label {
   outline-offset: 3px;
 }
 
+/* Underlined links: the line brightens, thickens and drops slightly on hover */
+.text-link,
+.card-sources a,
+.site-footer nav a {
+  text-decoration: underline 1px color-mix(in srgb, currentColor 50%, transparent);
+  text-underline-offset: 4px;
+  transition: text-decoration-color var(--ease), text-decoration-thickness var(--ease),
+    text-underline-offset var(--ease);
+}
+
+.text-link:hover,
+.card-sources a:hover,
+.site-footer nav a:hover {
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
 main:focus,
 .tray h3:focus,
 .quiz h2:focus {
@@ -938,7 +956,13 @@ main > .page-section {
 
 .article-card a {
   color: var(--text);
-  text-decoration: none;
+  text-decoration: underline 2px transparent;
+  text-underline-offset: 4px;
+  transition: text-decoration-color var(--ease);
+}
+
+.article-card:hover a {
+  text-decoration-color: currentColor;
 }
 
 /* Makes the whole card clickable */
@@ -965,7 +989,6 @@ main > .page-section {
 .text-link {
   color: var(--pine);
   font-weight: 600;
-  text-underline-offset: 4px;
 }
 
 .article,
@@ -1247,7 +1270,6 @@ main > .page-section {
   display: inline-block;
   padding-block: 0.25rem;
   color: inherit;
-  text-underline-offset: 4px;
 }
 
 /* Foods */
@@ -1355,11 +1377,6 @@ main > .page-section {
   gap: 0.4rem;
   min-height: 44px;
   color: inherit;
-  text-underline-offset: 4px;
-}
-
-.site-footer nav a:hover {
-  text-decoration-thickness: 2px;
 }
 
 .footer-wordmark {
