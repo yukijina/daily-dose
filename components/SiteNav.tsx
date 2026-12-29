@@ -41,7 +41,7 @@ export function SiteNav({ children }: { children: React.ReactNode }) {
       <button
         ref={button}
         type="button"
-        className="menu-button"
+        className="icon-button menu-button"
         aria-label="Menu"
         aria-expanded={open}
         aria-controls="site-nav-links"

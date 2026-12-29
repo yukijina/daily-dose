@@ -1,8 +1,10 @@
-import type { Metadata, Viewport } from "next";
+import type { Metadata } from "next";
 import { Bagel_Fat_One, Instrument_Sans, Red_Hat_Display } from "next/font/google";
 import Link from "next/link";
 import { RoutineLink } from "@/components/RoutineLink";
 import { SiteNav } from "@/components/SiteNav";
+import { ThemeToggle } from "@/components/ThemeToggle";
+import { themeScript } from "@/lib/theme";
 import "./globals.css";
 
 const display = Bagel_Fat_One({ weight: "400", subsets: ["latin"], variable: "--font-display" });
@@ -15,15 +17,18 @@ export const metadata: Metadata = {
     "Look up what common dietary supplements are generally used for, then sort yours into a morning and evening routine.",
 };
 
-export const viewport: Viewport = { themeColor: "#FFFAF7" };
-
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
       lang="en"
       className={`${display.variable} ${headline.variable} ${body.variable}`}
       data-scroll-behavior="smooth"
+      data-theme="light"
+      suppressHydrationWarning // The theme script can change data-theme before React loads.
     >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
       <body>
         <a className="skip-link" href="#main">
           Skip to main content
@@ -41,9 +46,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Link href="/quiz">Quiz</Link>
             <RoutineLink />
           </SiteNav>
-          <Link className="button button-outline" href="/discover">
-            Browse supplements
-          </Link>
+          <div className="header-actions">
+            <Link className="button button-outline" href="/discover">
+              Browse supplements
+            </Link>
+            <ThemeToggle />
+          </div>
         </header>
 
         {children}

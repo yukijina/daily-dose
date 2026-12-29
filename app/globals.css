@@ -10,13 +10,32 @@
   --on-pine: #f2fffc;
   --peach: #ffdbcb;
   --background: #fffaf7;
-  --surface: #ffffff;
+  --surface: #fffdfc;
   --surface-hover: #ffede6;
-  --text: #141d1c;
+  /* Dark text for bright brand colours; the same in both themes */
+  --ink: #141d1c;
+  --text: var(--ink);
   --text-muted: #3f4947;
   --line: #bfc9c6;
   --error: #9b1c1c;
   --control: #6f7977;
+  /* Colour-blocked panels and cards */
+  --fill-tangerine: var(--tangerine);
+  --fill-salmon: var(--salmon);
+  --fill-mint: var(--mint);
+  --fill-peach: var(--peach);
+  --fill-hover: rgb(255 250 247 / 45%);
+  --divider: rgb(20 29 28 / 28%);
+  /* Links, active borders and progress */
+  --accent: var(--pine);
+  /* Main buttons and selected chips */
+  --action: var(--pine);
+  --action-hover: var(--pine-deep);
+  --on-action: var(--on-pine);
+  --selected: var(--pine-deep);
+  --hero: linear-gradient(var(--pine) 35%, #1f3f3c 65%, var(--ink));
+  --footer: var(--pine);
+  --shadow: rgb(20 29 28 / 20%);
   --radius-sm: 16px;
   --radius: 24px;
   --radius-lg: 32px;
@@ -25,6 +44,40 @@
   --header-height: 4.5rem;
   --ease: 150ms ease-out;
   color-scheme: light;
+}
+
+/* The same palette after dark: pine-tinted backgrounds, warm off-white text, and
+   deep versions of the brand colours so large panels don't glare. */
+[data-theme="dark"] {
+  --background: #12201e;
+  --surface: #1a2c29;
+  --surface-hover: #243a36;
+  --text: #f3ebe6;
+  --text-muted: #bccac6;
+  --line: #38504b;
+  --error: #ffb8ab;
+  --control: #8fa39e;
+  --fill-tangerine: #5e3b2a;
+  --fill-salmon: #64342b;
+  --fill-mint: #1c5143;
+  --fill-peach: #463630;
+  --fill-hover: rgb(243 235 230 / 14%);
+  --divider: rgb(243 235 230 / 28%);
+  --accent: #6fe6c3;
+  --action: var(--mint);
+  --action-hover: #8defd0;
+  --on-action: var(--ink);
+  --selected: var(--mint);
+  --hero: linear-gradient(var(--pine) 35%, #28544f 65%, #1d3a36);
+  --footer: #1d423d;
+  --shadow: rgb(6 14 13 / 60%);
+  color-scheme: dark;
+}
+
+/* Take the edge off the bright illustrations. */
+[data-theme="dark"] :is(.article-card, .article, .food-card) img,
+[data-theme="dark"] .step-art {
+  filter: brightness(0.88);
 }
 
 *,
@@ -204,20 +257,27 @@ main:focus,
 }
 
 .site-header nav a:hover {
-  color: var(--pine);
+  color: var(--accent);
 }
 
 .site-header .button {
   display: none;
 }
 
-.menu-button {
-  display: none;
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-left: auto;
+}
+
+.icon-button {
+  display: inline-flex;
   align-items: center;
   justify-content: center;
+  flex: none;
   width: 44px;
   height: 44px;
-  margin-right: -10px;
   padding: 0;
   border: 0;
   border-radius: 50%;
@@ -225,13 +285,24 @@ main:focus,
   transition: background-color var(--ease);
 }
 
-.menu-button:hover {
+.icon-button:hover {
   background: var(--surface-hover);
 }
 
-.menu-button svg {
+.icon-button svg {
   width: 24px;
   height: 24px;
+}
+
+.menu-button {
+  display: none;
+  margin-right: -10px;
+}
+
+/* Shows the theme you would switch to */
+[data-theme="light"] .theme-sun,
+[data-theme="dark"] .theme-moon {
+  display: none;
 }
 
 .count {
@@ -239,7 +310,7 @@ main:focus,
   padding: 0 0.4rem;
   border-radius: 99px;
   background: var(--mint);
-  color: var(--text);
+  color: var(--ink);
   font-size: 0.875rem;
   font-weight: 600;
   text-align: center;
@@ -256,8 +327,8 @@ main:focus,
   padding: 0.6rem 1.5rem;
   border: 1px solid transparent;
   border-radius: 99px;
-  background: var(--pine);
-  color: var(--on-pine);
+  background: var(--action);
+  color: var(--on-action);
   font-size: 0.9375rem;
   font-weight: 600;
   text-decoration: none;
@@ -265,7 +336,7 @@ main:focus,
 }
 
 .button:hover {
-  background: var(--pine-deep);
+  background: var(--action-hover);
 }
 
 .button-outline {
@@ -299,7 +370,7 @@ main:focus,
 
 .hero-panel {
   border-radius: var(--radius-lg);
-  background: linear-gradient(var(--pine) 35%, #1f3f3c 65%, var(--text));
+  background: var(--hero);
   color: var(--on-pine);
   text-align: center;
   overflow: hidden;
@@ -346,7 +417,7 @@ main:focus,
 /* The default pine button would disappear into the dark panel. */
 .hero-actions .button {
   background: var(--mint);
-  color: var(--text);
+  color: var(--ink);
 }
 
 .hero-actions .button:hover {
@@ -403,19 +474,19 @@ main:focus,
 }
 
 .panel-tangerine {
-  background: var(--tangerine);
+  background: var(--fill-tangerine);
 }
 
 .panel-salmon {
-  background: var(--salmon);
+  background: var(--fill-salmon);
 }
 
 .panel-mint {
-  background: var(--mint);
+  background: var(--fill-mint);
 }
 
 .panel-peach {
-  background: var(--peach);
+  background: var(--fill-peach);
 }
 
 /* How it works */
@@ -458,7 +529,7 @@ main:focus,
 }
 
 .step-points {
-  border-block: 1px solid rgb(20 29 28 / 25%);
+  border-block: 1px solid var(--divider);
   font-size: 0.875rem;
 }
 
@@ -467,7 +538,7 @@ main:focus,
 }
 
 .step-points li + li {
-  border-top: 1px solid rgb(20 29 28 / 25%);
+  border-top: 1px solid var(--divider);
 }
 
 /* FAQ */
@@ -484,11 +555,11 @@ main:focus,
 
 .faq-list {
   margin-top: 2rem;
-  border-block: 1px solid rgb(20 29 28 / 30%);
+  border-block: 1px solid var(--divider);
 }
 
 .faq details + details {
-  border-top: 1px solid rgb(20 29 28 / 30%);
+  border-top: 1px solid var(--divider);
 }
 
 .faq summary {
@@ -556,7 +627,7 @@ main:focus,
 
 .newsletter input:hover,
 .newsletter input:focus {
-  border-color: var(--pine);
+  border-color: var(--accent);
 }
 
 .newsletter input[aria-invalid="true"] {
@@ -623,7 +694,7 @@ main > .page-section {
 
 .search input:hover,
 .search input:focus {
-  border-color: var(--pine);
+  border-color: var(--accent);
 }
 
 .search input::placeholder {
@@ -657,9 +728,9 @@ main > .page-section {
 }
 
 .chip[aria-pressed="true"] {
-  border-color: var(--pine);
-  background: var(--pine);
-  color: var(--on-pine);
+  border-color: var(--action);
+  background: var(--action);
+  color: var(--on-action);
 }
 
 .result-count {
@@ -680,19 +751,19 @@ main > .page-section {
   height: 100%;
   padding: 1.5rem;
   border-radius: var(--radius);
-  background: var(--tangerine);
+  background: var(--fill-tangerine);
 }
 
 .card[data-category="Minerals"] {
-  background: var(--mint);
+  background: var(--fill-mint);
 }
 
 .card[data-category="Herbs"] {
-  background: var(--salmon);
+  background: var(--fill-salmon);
 }
 
 .card[data-category="Everyday extras"] {
-  background: var(--peach);
+  background: var(--fill-peach);
 }
 
 .card h2 {
@@ -747,13 +818,13 @@ main > .page-section {
 }
 
 .slot-button:hover {
-  background: rgb(255 250 247 / 45%);
+  background: var(--fill-hover);
 }
 
 .slot-button[aria-pressed="true"] {
-  border-color: var(--pine-deep);
-  background: var(--pine-deep);
-  color: var(--on-pine);
+  border-color: var(--selected);
+  background: var(--selected);
+  color: var(--on-action);
 }
 
 .slot-icon {
@@ -774,7 +845,7 @@ main > .page-section {
 }
 
 .tray {
-  --slot: var(--tangerine);
+  --slot: var(--fill-tangerine);
   --slot-text: var(--text);
   margin-bottom: 1.25rem;
   border-radius: var(--radius);
@@ -813,7 +884,7 @@ main > .page-section {
 }
 
 .tray-empty a {
-  color: var(--pine);
+  color: var(--accent);
   font-weight: 600;
   text-underline-offset: 4px;
 }
@@ -855,11 +926,11 @@ main > .page-section {
 }
 
 .tray input:hover {
-  border-color: var(--pine);
+  border-color: var(--accent);
 }
 
 .tray input:checked {
-  border-color: var(--pine);
+  border-color: var(--accent);
   background: var(--pine)
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.5l3.2 3.2L13 4.8' fill='none' stroke='%23F2FFFC' stroke-width='2.8'/%3E%3C/svg%3E")
     center / 100% no-repeat;
@@ -883,6 +954,7 @@ main > .page-section {
 
 .remove:hover {
   background: var(--coral);
+  color: var(--ink);
 }
 
 .remove svg {
@@ -934,7 +1006,7 @@ main > .page-section {
 }
 
 .article-card:hover {
-  background: var(--peach);
+  background: var(--fill-peach);
 }
 
 .article-card img,
@@ -987,7 +1059,7 @@ main > .page-section {
 }
 
 .text-link {
-  color: var(--pine);
+  color: var(--accent);
   font-weight: 600;
 }
 
@@ -1056,7 +1128,7 @@ main > .page-section {
 .quiz-card {
   padding: clamp(1.25rem, 4vw, 2.5rem);
   border-radius: var(--radius-lg);
-  background: var(--peach);
+  background: var(--fill-peach);
 }
 
 .quiz-count {
@@ -1081,12 +1153,12 @@ main > .page-section {
 
 .quiz-card progress::-webkit-progress-value {
   border-radius: 99px;
-  background: var(--pine);
+  background: var(--accent);
 }
 
 .quiz-card progress::-moz-progress-bar {
   border-radius: 99px;
-  background: var(--pine);
+  background: var(--accent);
 }
 
 .quiz-card h2 {
@@ -1117,7 +1189,7 @@ main > .page-section {
 }
 
 .quiz-choices label:has(:checked) {
-  border-color: var(--pine);
+  border-color: var(--accent);
 }
 
 .quiz-choices label:has(:focus-visible) {
@@ -1131,7 +1203,7 @@ main > .page-section {
   height: 1.25rem;
   margin: 0;
   outline: none;
-  accent-color: var(--pine);
+  accent-color: var(--accent);
 }
 
 .quiz-actions {
@@ -1151,7 +1223,7 @@ main > .page-section {
 }
 
 .quiz-score .button-outline:hover {
-  background: rgb(255 250 247 / 45%);
+  background: var(--fill-hover);
 }
 
 .quiz-review-title {
@@ -1178,6 +1250,7 @@ main > .page-section {
 .quiz-review .pill-label {
   border-color: transparent;
   background: var(--tangerine);
+  color: var(--ink);
   font-weight: 600;
 }
 
@@ -1225,6 +1298,7 @@ main > .page-section {
 .routine-check .pill-label {
   border-color: transparent;
   background: var(--mint);
+  color: var(--ink);
   font-weight: 600;
 }
 
@@ -1250,15 +1324,15 @@ main > .page-section {
   gap: 0.75rem;
   padding: 1.5rem;
   border-radius: var(--radius);
-  background: var(--mint);
+  background: var(--fill-mint);
 }
 
 .pairing-card[data-kind="apart"] {
-  background: var(--tangerine);
+  background: var(--fill-tangerine);
 }
 
 .pairing-card[data-kind="ask"] {
-  background: var(--peach);
+  background: var(--fill-peach);
 }
 
 .card-sources {
@@ -1326,6 +1400,7 @@ main > .page-section {
 .food-nutrients .pill-label {
   border-color: transparent;
   background: var(--mint);
+  color: var(--ink);
   font-weight: 600;
 }
 
@@ -1343,7 +1418,7 @@ main > .page-section {
 .site-footer {
   margin-top: 2rem;
   padding: 3rem 0 1.5rem;
-  background: var(--pine);
+  background: var(--footer);
   color: var(--on-pine);
 }
 
@@ -1391,6 +1466,15 @@ main > .page-section {
 /* The links don't fit beside the wordmark on phones, so they open from a
    menu button. */
 @media (max-width: 47.99rem) {
+  /* Keep the menu button in the corner, after the theme toggle. */
+  .site-header nav {
+    order: 1;
+  }
+
+  .site-header {
+    gap: 0.25rem;
+  }
+
   .menu-button {
     display: inline-flex;
   }
@@ -1413,7 +1497,7 @@ main > .page-section {
     border-bottom: 1px solid var(--line);
     border-radius: 0 0 var(--radius) var(--radius);
     background: var(--background);
-    box-shadow: 0 16px 24px -12px rgb(20 29 28 / 0.2);
+    box-shadow: 0 16px 24px -12px var(--shadow);
   }
 
   .site-header .nav-links a {
@@ -1441,7 +1525,7 @@ main > .page-section {
 @media (min-width: 48rem) {
   .site-header {
     display: grid;
-    grid-template-columns: 1fr auto 1fr;
+    grid-template-columns: 1fr auto auto;
   }
 
   .site-header .wordmark {
@@ -1487,10 +1571,16 @@ main > .page-section {
   }
 }
 
+/* Centre the links once there is room to spare. */
+@media (min-width: 60rem) {
+  .site-header {
+    grid-template-columns: 1fr auto 1fr;
+  }
+}
+
 @media (min-width: 69rem) {
   .site-header .button {
     display: inline-flex;
-    justify-self: end;
   }
 }
 
