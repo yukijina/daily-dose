@@ -15,6 +15,7 @@
   --text: #141d1c;
   --text-muted: #3f4947;
   --line: #bfc9c6;
+  --error: #9b1c1c;
   --control: #6f7977;
   --radius-sm: 16px;
   --radius: 24px;
@@ -395,6 +396,10 @@ main:focus,
   background: var(--mint);
 }
 
+.panel-peach {
+  background: var(--peach);
+}
+
 /* How it works */
 
 .panel-heading {
@@ -495,6 +500,64 @@ main:focus,
 .faq details p {
   max-width: 42rem;
   padding-bottom: 1.1rem;
+}
+
+/* Newsletter */
+
+.newsletter {
+  display: grid;
+  gap: 1.5rem 2rem;
+}
+
+.newsletter-copy p {
+  margin-top: 0.6rem;
+}
+
+.newsletter label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+.newsletter-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.newsletter input {
+  flex: 1 1 14rem;
+  min-width: 0;
+  min-height: 48px;
+  padding: 0.5rem 1.1rem;
+  border: 1px solid var(--control);
+  border-radius: 99px;
+  background: var(--surface);
+  transition: border-color var(--ease);
+}
+
+.newsletter input:hover,
+.newsletter input:focus {
+  border-color: var(--pine);
+}
+
+.newsletter input[aria-invalid="true"] {
+  border-color: var(--error);
+  box-shadow: inset 0 0 0 1px var(--error);
+}
+
+.newsletter input::placeholder {
+  color: var(--text-muted);
+  opacity: 1;
+}
+
+.newsletter form p:not(:empty) {
+  margin-top: 0.6rem;
+}
+
+.newsletter-error {
+  color: var(--error);
+  font-weight: 600;
 }
 
 /* Catalog and routine */
@@ -1379,6 +1442,10 @@ main > .page-section {
 
   .faq {
     grid-template-columns: 1fr 2fr;
+  }
+
+  .newsletter {
+    grid-template-columns: 1fr 1fr;
   }
 
   .footer-inner {

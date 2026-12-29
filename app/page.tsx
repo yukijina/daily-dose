@@ -3,6 +3,7 @@ import { Faq } from "@/components/Faq";
 import { HeroArt } from "@/components/HeroArt";
 import { HomeRoutine } from "@/components/HomeRoutine";
 import { HowItWorks } from "@/components/HowItWorks";
+import { Newsletter } from "@/components/Newsletter";
 
 export default function Home() {
   return (
@@ -37,6 +38,7 @@ export default function Home() {
       <HomeRoutine />
       <HowItWorks />
       <Faq />
+      <Newsletter />
     </main>
   );
 }
